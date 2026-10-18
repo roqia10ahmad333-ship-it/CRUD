@@ -23,7 +23,7 @@ The demo URL :(https://crud-nine-liard.vercel.app/)
 
 The video on how to use it :(https://drive.google.com/file/d/1R1rcqskeJheTz7RoJwL5UC51xKAl3bOw/view?usp=sharing)
 
-I used Geminy AI for Just basic code of JS and I added to it and fixed errors 
+I used Gemini AI for Just basic code of JS and I added to it and fixed errors 
 
-Buit for Horizons Hack , I hope to accept it, Thank uou.
+Buit for Horizons Hack , I hope to accept it, Thank you.
 
